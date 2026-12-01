@@ -17,7 +17,7 @@ class Map(Enum):
                [os.path.join("Base.SC2Data", "GameData", "Terrain", "Classic.xml")],
                os.path.join(KS2_MAPS_DIRECTORY, "classic.SC2Map"),
                False,
-               True,
+               False,
                False,
                Developer.Luminous)
     Duck_Map = (1,
@@ -59,7 +59,7 @@ class Map(Enum):
                          [os.path.join("Base.SC2Data", "GameData", "Terrain", "RuinsOfImladoon.xml")],
                          os.path.join(KS2_MAPS_DIRECTORY, "ruins_of_imladoon.SC2Map"),
                          False,
-                         True,
+                         False,
                          False,
                          Developer.Templar)
     Four_Seasons = (4,
@@ -142,7 +142,7 @@ class Map(Enum):
                      [os.path.join("Base.SC2Data", "GameData", "Terrain", "LostTides.xml")],
                      os.path.join(KS2_MAPS_DIRECTORY, "lost_tides.SC2Map"),
                      True,
-                     False,
+                     True,
                      False,
                      Developer.Templar)
     Death_Valley = (10,
@@ -156,7 +156,7 @@ class Map(Enum):
                      [os.path.join("Base.SC2Data", "GameData", "Terrain", "DeathValley.xml")],
                      os.path.join(KS2_MAPS_DIRECTORY, "death_valley.SC2Map"),
                      True,
-                     True,
+                     False,
                      True,
                      None)                     
     Snow_Prism = (11,
@@ -185,7 +185,7 @@ class Map(Enum):
                      [],
                      os.path.join(KS2_MAPS_DIRECTORY, "adun_temple.SC2Map"),
                      True,
-                     True,
+                     False,
                      False,
                      Developer.Luminous)
 
@@ -256,7 +256,7 @@ class Map(Enum):
                      [os.path.join("Base.SC2Data", "GameData", "Terrain", "LastSanctuary.xml")],
                      os.path.join(KS2_MAPS_DIRECTORY, "last_sanctuary.SC2Map"),
                      True,
-                     False,
+                     True,
                      False,
                      Developer.Feanor)
     No_Hope = (18,
@@ -270,7 +270,7 @@ class Map(Enum):
                      [os.path.join("Base.SC2Data", "GameData", "Terrain", "NoHope.xml")],
                      os.path.join(KS2_MAPS_DIRECTORY, "no_hope.SC2Map"),
                      False,
-                     True,
+                     False,
                      False,
                      Developer.SmugWyrmling)
                      
